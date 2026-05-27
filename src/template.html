@@ -8,7 +8,35 @@
     <title>Document</title>
 </head>
 <body>
-    aweafwe
+    <h1>Weather App</h1>
+    <div class="form-container">
+        <form id="form">
+            <div class="input-container">
+                <label for="location">Enter your location: </label>
+                <input type="text" id="location" name="location" required>
+            </div>
+            <div class="input-container">
+                <label for="date-start">Choose start date:</label>
+                <input type="date" id="date-start" name="date-start">
+            </div>
+            <div class="input-container">
+                <label for="date-end">Choose end date:</label>
+                <input type="date" id="date-end" name="date-end">
+            </div>
+            <div class="buttons-container">
+                <button id="submit-btn">Submit</button>
+                <button id="clear-btn">Clear</button>
+            </div>
+
+        </form>
+    </div>
+
+    <div class="content-container">
+        <h1 id="location-title"></h1>
+        <h2 id="temperature"></h2>
+        <div id="days"></div>
+    </div>
+
 
 </body>
 </html>

@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+}
+
+.content-container {
+    text-transform: capitalize;
+    text-align: center;
+}
+
+.forecast-div {
+    display: flex;
+}
+
+.day-div {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+#days {
+    justify-self: center;
+}
